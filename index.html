@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="a small, warm, interactive sky-themed page for someone special.">
+  <meta name="theme-color" content="#87CEEB">
+  <title>Before This Becomes a Story</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scrollProgress"></span>
+  </div>
+
+  <!-- decorative sky background -->
+  <div class="sky-decor" aria-hidden="true">
+    <span class="cloud cloud-one"></span>
+    <span class="cloud cloud-two"></span>
+    <span class="cloud cloud-three"></span>
+    <span class="glow glow-one"></span>
+    <span class="glow glow-two"></span>
+    <div id="backgroundStars" class="background-stars"></div>
+  </div>
+
+  <nav class="navbar" aria-label="navigasi utama">
+    <a class="brand" href="#home" aria-label="kembali ke halaman awal">
+      <span class="brand-mark">☁</span>
+      <span>before this becomes a story</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#home">home</a>
+      <a href="#story">story</a>
+      <a href="#about-you">about you</a>
+      <a href="#messages">messages</a>
+      <a href="#game">game</a>
+      <a href="#ending">ending</a>
+    </div>
+
+    <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span class="music-label">music off</span>
+    </button>
+  </nav>
+
+  <!-- ganti file musik di src ini -->
+  <!-- gunakan file lokal seperti music.mp3, atau ganti src dengan URL mp3 yang valid -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <main>
+    <!-- halaman pembuka -->
+    <section id="home" class="hero section">
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">a little page beneath the same sky</p>
+        <h1 class="site-title">before this becomes a story</h1>
+
+        <div class="typing-line" aria-label="hai, kamu.">
+          <span id="typingText"></span><span class="typing-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-copy">
+          aku membuat halaman kecil ini untuk seseorang yang kehadirannya perlahan menjadi bagian menyenangkan dalam hariku.
+        </p>
+
+        <a class="primary-button" href="#story">
+          buka cerita kecil ini
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span></span>
+        scroll pelan-pelan
+      </div>
+    </section>
+
+    <!-- chapter 01 -->
+    <section id="story" class="chapter section">
+      <div class="section-heading reveal">
+        <p class="chapter-number">chapter 01</p>
+        <h2>the day i met you</h2>
+        <p>beberapa pertemuan datang tanpa rencana, lalu diam-diam tinggal lebih lama di ingatan.</p>
+      </div>
+
+      <article class="glass-card story-card reveal">
+        <div class="story-copy">
+          <p>
+            awalnya aku nggak pernah berpikir kakak akan menjadi seseorang yang cukup sering muncul di pikiranku.
+            tetapi semakin lama kita berbicara, semakin aku menyadari kalau mengenal kakak adalah salah satu hal
+            menyenangkan yang terjadi belakangan ini.
+          </p>
+        </div>
+
+        <div class="memory-grid">
+          <!-- ubah teks di dalam elemen contenteditable untuk menyesuaikan cerita -->
+          <div class="memory-item full-width">
+            <span class="memory-icon" aria-hidden="true">☾</span>
+            <div>
+              <p class="memory-label">first impression</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">
+                awalnya kukira kakak orangnya cukup cuek. ternyata kakak punya cara sendiri untuk membuat percakapan sederhana terasa menyenangkan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </article>
+    </section>
+
+    <!-- chapter 02 -->
+    <section id="about-you" class="chapter section soft-section">
+      <div class="section-heading reveal">
+        <p class="chapter-number">chapter 02</p>
+        <h2>little things about you</h2>
+        <p>hal kecil sering kali menjadi alasan paling sederhana untuk merasa nyaman mengenal seseorang.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card trait-card reveal">
+          <span class="trait-icon cloud-icon" aria-hidden="true">☁</span>
+          <h3>cara kamu bercerita</h3>
+          <p>aku suka ketika kakak menceritakan hal-hal sederhana dengan penuh semangat.</p>
+        </article>
+
+        <article class="glass-card trait-card reveal">
+          <span class="trait-icon star-icon" aria-hidden="true">✦</span>
+          <h3>selera humor kamu</h3>
+          <p>terkadang sedikit garing, tetapi entah kenapa tetap berhasil membuatku tersenyum.</p>
+        </article>
+
+        <article class="glass-card trait-card reveal">
+          <span class="trait-icon moon-icon" aria-hidden="true">☾</span>
+          <h3>cara kamu memperlakukan orang</h3>
+          <p>ada sisi lembut dalam dirimu yang mungkin tidak selalu kakak sadari. (walaupun banyak tengilnya siiii) </p>
+        </article>
+
+        <article class="glass-card trait-card reveal">
+          <span class="trait-icon rainbow-icon" aria-hidden="true">⌒</span>
+          <h3>kehadiran kamu</h3>
+          <p>kakak tidak harus melakukan sesuatu yang besar. terkadang, melihat pesan darimu saja sudah cukup membuat hariku terasa lebih baik.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- chapter 03 -->
+    <section id="reminders" class="chapter section">
+      <div class="section-heading reveal">
+        <p class="chapter-number">chapter 03</p>
+        <h2>things that remind me of you</h2>
+        <p>
+          hal-hal sederhana terkadang menyimpan ingatan yang paling lama. entah kenapa, beberapa lagu,
+          warna, dan suasana tertentu sekarang sering mengingatkanku kepadamu.
+        </p>
+      </div>
+
+      <div class="reminder-layout">
+        <div class="timeline glass-card reveal">
+          <!-- semua isi timeline ini dapat diedit langsung dari browser -->
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-label">lagu yang mengingatkanku kepadamu</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">Until I Found You - Stephen Sanchez</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-label">warna yang terasa cocok denganmu</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">biru langit setelah hujan</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-label">waktu ketika kita sering berbicara</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">malam hari, ketika semuanya mulai tenang</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-label">kata atau kalimat yang sering kamu ucapkan</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">“Bocillllll”</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <p class="timeline-label">momen kecil yang paling kuingat</p>
+              <p class="editable-text" contenteditable="true" spellcheck="false">kalo kakak mulai banyak yapping ke aku</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- chapter 04 -->
+    <section id="messages" class="chapter section soft-section">
+      <div class="section-heading reveal">
+        <p class="chapter-number">chapter 04</p>
+        <h2>a button for you</h2>
+        <p>sebuah sudut kecil yang bisa kamu buka kapan pun harimu terasa terlalu penuh.</p>
+      </div>
+
+      <article class="glass-card message-card reveal">
+        <div class="message-decoration" aria-hidden="true">
+          <span>✦</span><span>☁</span><span>✧</span>
+        </div>
+
+        <p class="message-kicker">a little message for you</p>
+        <div id="messageDisplay" class="message-display" aria-live="polite">
+          semoga hari ini memiliki setidaknya satu alasan kecil untuk membuatmu tersenyum.
+        </div>
+
+        <button id="messageButton" class="primary-button" type="button">
+          klik ketika harimu terasa melelahkan
+        </button>
+
+        <div id="messageParticles" class="message-particles" aria-hidden="true"></div>
+      </article>
+    </section>
+
+    <!-- chapter 05 -->
+    <section id="game" class="chapter section">
+      <div class="section-heading reveal">
+        <p class="chapter-number">chapter 05</p>
+        <h2>catch a little happiness</h2>
+        <p>tangkap bintang-bintang kecil sebelum waktunya habis.</p>
+      </div>
+
+      <article class="game-shell glass-card reveal">
+        <div class="game-toolbar">
+          <div class="game-stat">
+            <span>score</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+
+          <div class="game-title">
+            <span aria-hidden="true">✦</span>
+            <p>little sky game</p>
+            <span aria-hidden="true">✦</span>
+          </div>
+
+          <div class="game-stat">
+            <span>time</span>
+            <strong><span id="timeValue">20</span>s</strong>
+          </div>
+        </div>
+
+        <div id="gameArea" class="game-area" aria-label="area permainan menangkap bintang">
+          <div class="game-cloud game-cloud-one" aria-hidden="true"></div>
+          <div class="game-cloud game-cloud-two" aria-hidden="true"></div>
+
+          <div id="gameIntro" class="game-overlay">
+            <span class="big-star" aria-hidden="true">✦</span>
+            <h3>ready to catch some stars?</h3>
+            <p>gunakan mouse atau sentuh bintang yang muncul.</p>
+            <button id="startGameButton" class="primary-button" type="button">mulai bermain</button>
+          </div>
+
+          <button id="catchStar" class="catch-star" type="button" aria-label="tangkap bintang" hidden>★</button>
+
+          <div id="gameResult" class="game-overlay" hidden>
+            <span class="big-star" aria-hidden="true">✦</span>
+            <h3>waktunya habis</h3>
+            <p class="final-score">skormu: <strong id="finalScore">0</strong></p>
+            <p id="resultMessage"></p>
+            <button id="restartGameButton" class="primary-button" type="button">main lagi</button>
+          </div>
+
+          <div id="gameParticles" class="game-particles" aria-hidden="true"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- halaman terakhir -->
+    <section id="ending" class="ending section">
+      <div id="endingStars" class="ending-stars" aria-hidden="true"></div>
+
+      <div class="ending-content reveal">
+        <p>aku tidak tahu nantinya kita akan menjadi apa.</p>
+        <p>mungkin hanya dua orang yang pernah saling mengenal, atau mungkin halaman kecil ini akan menjadi awal dari cerita yang lebih panjang.</p>
+        <p>tetapi untuk sekarang, aku hanya ingin kamu mengetahui satu hal.</p>
+
+        <h2>aku senang bisa bertemu dan mengenalmu kak Tiara.
+        </h2>
+
+        <button id="endingButton" class="ending-button" type="button">
+          thank you for being here ☁️
+        </button>
+
+        <p id="endingMessage" class="ending-message" aria-live="polite"></p>
+      </div>
+
+      <footer>
+        <p>made gently, under the same sky.</p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
